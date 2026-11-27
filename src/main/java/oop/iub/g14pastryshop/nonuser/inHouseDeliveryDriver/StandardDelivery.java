@@ -13,6 +13,16 @@ public class StandardDelivery extends DeliveryOrder{
     public double calculateTotalBill(){
         return getCodAmount() + deliveryFee;
     }
+
+    @Override
+    public boolean checkAddress(){
+        if (getDeliveryAddress() != null && getDeliveryAddress().isValidAddress()) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+
     @Override
     public boolean checkItems(){
         if (getOrderId() != null && !getOrderId().isEmpty()){
@@ -21,6 +31,7 @@ public class StandardDelivery extends DeliveryOrder{
             return false;
         }
     }
+
     @Override
     public boolean checkDeliveryOTP(String otp){
         if (otp != null && otp.length() ==4){
