@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="594.0" prefWidth="868.0" xmlns="http://javafx.com/javafx/21.0.6" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Controller.KitchenHeadViewController">
+   <children>
+      <TextField fx:id="logidtextfield" layoutX="123.0" layoutY="14.0" />
+      <TextField fx:id="quantitytextfield" layoutX="130.0" layoutY="48.0" />
+      <TextField fx:id="staffnametextfield" layoutX="130.0" layoutY="85.0" />
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text layoutX="30.0" layoutY="31.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Log Id:" wrappingWidth="76.13671875" />
+      <Text layoutX="30.0" layoutY="65.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity:" wrappingWidth="76.13671875" />
+      <Text layoutX="30.0" layoutY="102.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Staff Name" wrappingWidth="76.13671875" />
+      <ComboBox fx:id="logtypecombobox" layoutX="136.0" layoutY="120.0" prefWidth="150.0" promptText="Log Type" />
+      <DatePicker fx:id="activitydate" layoutX="124.0" layoutY="154.0" />
+      <Text layoutX="22.0" layoutY="167.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Activity date" wrappingWidth="76.13671875" />
+      <Button layoutX="93.0" layoutY="208.0" mnemonicParsing="false" onAction="#addLogButtonOnAction" text="Add Log" />
+      <TableView fx:id="kitchentableview" layoutX="77.0" layoutY="262.0" prefHeight="253.0" prefWidth="576.0">
+        <columns>
+          <TableColumn fx:id="logidColum" prefWidth="75.0" text="Log Id" />
+          <TableColumn fx:id="quantityColum" prefWidth="75.0" text="Quantity" />
+            <TableColumn fx:id="staffnameColum" prefWidth="75.0" text="Staff Name" />
+            <TableColumn fx:id="activitydateColumn" prefWidth="75.0" text="Activity Date" />
+        </columns>
+      </TableView>
+      <Label text="Label" />
+      <Label fx:id="summerylabel" layoutX="177.0" layoutY="523.0" text="Label" />
+       <Button layoutX="650.0" layoutY="525.0" mnemonicParsing="false" onAction="#switchToCakeDecorator" text="Go to Cake Decorator" />
+   </children>
+</AnchorPane>

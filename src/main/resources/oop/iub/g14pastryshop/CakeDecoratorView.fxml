@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="580.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/21.0.6" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Controller.CakeDecoratorViewController">
+    <children>
+        <Label layoutX="35.0" layoutY="25.0" text="Task ID:" />
+        <TextField fx:id="taskIdField" layoutX="140.0" layoutY="21.0" />
+
+        <Label layoutX="35.0" layoutY="65.0" text="Customer Name:" />
+        <TextField fx:id="customerNameField" layoutX="140.0" layoutY="61.0" />
+
+        <Label layoutX="35.0" layoutY="105.0" text="Cake Type:" />
+        <ComboBox fx:id="cakeTypeComboBox" layoutX="140.0" layoutY="101.0" prefWidth="150.0" promptText="Select Type" />
+
+        <Label layoutX="350.0" layoutY="25.0" text="Flavour:" />
+        <TextField fx:id="flavourField" layoutX="450.0" layoutY="21.0" />
+
+        <Label layoutX="350.0" layoutY="65.0" text="Weight (lbs):" />
+        <TextField fx:id="weightField" layoutX="450.0" layoutY="61.0" />
+
+        <Label layoutX="350.0" layoutY="105.0" text="Delivery Date:" />
+        <DatePicker fx:id="deliveryDatePicker" layoutX="450.0" layoutY="101.0" />
+
+        <Button layoutX="140.0" layoutY="155.0" mnemonicParsing="false" onAction="#addTaskButtonOnAction" text="Add Decorating Task" />
+
+        <TableView fx:id="decoratorTableView" layoutX="35.0" layoutY="210.0" prefHeight="300.0" prefWidth="780.0">
+            <columns>
+                <TableColumn fx:id="colTaskId" prefWidth="120.0" text="Task ID" />
+                <TableColumn fx:id="colCustomer" prefWidth="180.0" text="Customer Name" />
+                <TableColumn fx:id="colEvent" prefWidth="150.0" text="Event Type" />
+                <TableColumn fx:id="colDeadline" prefWidth="160.0" text="Delivery Date" />
+                <TableColumn fx:id="colStatus" prefWidth="160.0" text="Status" />
+            </columns>
+        </TableView>
+
+        <Label fx:id="summaryLabel" layoutX="35.0" layoutY="530.0" text="Total Tasks: 0" />
+        <Button layoutX="650.0" layoutY="525.0" mnemonicParsing="false" onAction="#switchToKitchenHead" text=" Go to Kitchen Head" />
+    </children>
+</AnchorPane>
