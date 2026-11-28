@@ -26,7 +26,7 @@ public class HelloController {
     @FXML
     private ListView<String> ingredientListView;
 
-    private final InventoryManager inventoryManager = new InventoryManager("InventoryManager", "Manager");
+    private final InventoryManager inventoryManager = new InventoryManager("InventoryManager");
     private final Cashier cashier = new Cashier("Cashier");
     private final List<RawIngredient> ingredientList = new ArrayList<>();
     private final List<InventoryItem> allItems = new ArrayList<>();
@@ -51,7 +51,7 @@ public class HelloController {
         }
 
         String id = "RAW-" + UUID.randomUUID().toString().substring(0, 6);
-        String sku = name.toUpperCase().replaceAll("\\s+", "-") + "-" + (ingredientList.size() + 1);
+        String sku = name.toUpperCase().replaceAll("\\s+", "-") + "-" + id.substring(4);
 
         RawIngredient ingredient = new RawIngredient(
                 id,
@@ -99,29 +99,32 @@ public class HelloController {
             return;
         }
 
+        if (orderQty <= 0) {
+            welcomeText.setText("Order quantity must be greater than zero.");
+            return;
+        }
+
         Map<String, Double> priceCatalog = buildPriceCatalog();
+        double unitPrice = priceCatalog.getOrDefault(itemName, 0.0);
+        if (unitPrice <= 0.0) {
+            try {
+                unitPrice = Double.parseDouble(priceField.getText().trim());
+            } catch (NumberFormatException e) {
+                welcomeText.setText("Item not found in catalog and no valid price entered.");
+                return;
+            }
+        }
+
+        double totalBill = unitPrice * orderQty;
+        String txId = "TX-" + UUID.randomUUID().toString().substring(0, 6);
+
         try {
-            cashier.clearOrder();
-            cashier.addItemToOrder(itemName, orderQty);
-            double totalBill = cashier.calculateTotal(priceCatalog, 0.0);
-
-            ArrayList<InventoryItem> stockCopy = new ArrayList<>(allItems);
-            cashier.confirmOrder(stockCopy);
-
-            allItems.clear();
-            allItems.addAll(stockCopy);
-            syncRawIngredientList();
-            refreshListView(ingredientList);
-
-            welcomeText.setText("Order confirmed for " + itemName
-                    + " | Qty: " + orderQty
-                    + " | Total: " + totalBill);
-
+            cashier.createCounterSaleBill(txId, "Counter Customer", totalBill, txId, false, "Cash");
+            welcomeText.setText("Bill recorded for " + itemName + " | Qty: " + orderQty + " | Total: " + totalBill);
             skuField.clear();
             quantityField.clear();
             priceField.clear();
-        } catch (IllegalArgumentException | IllegalStateException e) {
-            cashier.clearOrder();
+        } catch (IllegalArgumentException e) {
             welcomeText.setText(e.getMessage());
         }
     }
@@ -227,7 +230,7 @@ public class HelloController {
             }
         }
 
-        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) from storage. | User: " + inventoryManager);
+        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) from storage.");
         refreshListView(ingredientList);
     }
 
@@ -243,7 +246,7 @@ public class HelloController {
         ingredientListView.getItems().clear();
         for (RawIngredient raw : displayedIngredients) {
             String status = raw.getConditionStatus() == null ? "Normal" : raw.getConditionStatus();
-            ingredientListView.getItems().add(raw.toString() + " - Qty: " + raw.getQuantity() + " (" + status + ")");
+            ingredientListView.getItems().add(raw.toString() + " - Qty: " + raw.getQuantity() + " - Status: " + status);
         }
     }
 }

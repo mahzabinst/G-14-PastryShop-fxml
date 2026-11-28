@@ -1,8 +1,8 @@
 package oop.iub.g14pastryshop;
+
 import oop.iub.g14pastryshop.nonuser.InventoryItem;
 import oop.iub.g14pastryshop.user.CashierTransaction;
 
-import java.io.EOFException;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -14,6 +14,7 @@ import java.util.List;
 
 public class FileRepository {
     private static final String FILE_PATH = "inventory_data_v2.bin";
+    private static final String CASHIER_TRANSACTIONS_FILE = "data/cashier_transactions.dat";
 
     public static void saveStock(ArrayList<InventoryItem> items) {
         try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(FILE_PATH))) {
@@ -22,7 +23,6 @@ public class FileRepository {
             e.printStackTrace();
         }
     }
-    private static final String CASHIER_TRANSACTIONS_FILE = "data/cashier_transactions.dat";
 
     public void saveCashierTransactions(List<CashierTransaction> transactions) throws IOException {
         File file = new File(CASHIER_TRANSACTIONS_FILE);
@@ -45,12 +45,15 @@ public class FileRepository {
 
         try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {
             Object obj = ois.readObject();
-            if (obj instanceof List<?>) {
-                return (List<CashierTransaction>) obj;
+            List<CashierTransaction> result = new ArrayList<>();
+            if (obj instanceof List<?> list) {
+                for (Object item : list) {
+                    if (item instanceof CashierTransaction tx) {
+                        result.add(tx);
+                    }
+                }
             }
-            return new ArrayList<>();
-        } catch (EOFException e) {
-            return new ArrayList<>();
+            return result;
         }
     }
 
