@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="586.0" prefWidth="713.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.InventoryManager">
+   <children>
+      <ComboBox fx:id="itemCategoryComboBox" layoutX="100.0" layoutY="29.0" prefWidth="150.0" />
+      <Label layoutX="25.0" layoutY="33.0" text="Category" />
+      <TextField fx:id="itemIdTextField" layoutX="78.0" layoutY="64.0" />
+      <Label layoutX="25.0" layoutY="68.0" text="Item Id:" />
+      <TextField fx:id="skuTextField" layoutX="421.0" layoutY="20.0" />
+      <Label layoutX="368.0" layoutY="24.0" text="SKU:" />
+      <TextField fx:id="itemNameTextField" layoutX="85.0" layoutY="99.0" />
+      <Label layoutX="15.0" layoutY="103.0" text="Item Name" />
+      <Label layoutX="19.0" layoutY="134.0" text="Quantity:" />
+      <TextField fx:id="quantityTextField" layoutX="85.0" layoutY="130.0" />
+      <Label fx:id="unitPriceTextField" layoutX="25.0" layoutY="174.0" text="Unit Price:" />
+      <TextField fx:id="quantityTextField1" layoutX="91.0" layoutY="170.0" />
+      <Label fx:id="unitPriceTextField1" layoutX="25.0" layoutY="213.0" text="Record Level:" />
+      <TextField fx:id="recordLevelTextField" layoutX="106.0" layoutY="209.0" />
+      <DatePicker fx:id="expirydateDatePicker" layoutX="93.0" layoutY="256.0" />
+      <Label layoutX="25.0" layoutY="260.0" text="Expiry Dare:" />
+      <Label fx:id="unitPriceTextField2" layoutX="25.0" layoutY="305.0" text="Batch:" />
+      <TextField fx:id="batchTextField" layoutX="91.0" layoutY="301.0" />
+      <Button layoutX="59.0" layoutY="350.0" mnemonicParsing="false" onAction="#handleAddItemButtonOnAction" text="Add Item" />
+      <Button layoutX="224.0" layoutY="350.0" mnemonicParsing="false" onAction="#handleRestockButtonOnAction" text="Restock" />
+      <Button layoutX="502.0" layoutY="347.0" mnemonicParsing="false" onAction="#handleExpiryAlertButtonOnAction" text="Expiry Alert" />
+      <Button layoutX="353.0" layoutY="350.0" mnemonicParsing="false" onAction="#handleLowStockFilterButtonOnAction" text="Low Stock" />
+      <TableView layoutX="73.0" layoutY="395.0" prefHeight="143.0" prefWidth="528.0">
+        <columns>
+          <TableColumn fx:id="skuCol" prefWidth="75.0" text="SKU" />
+          <TableColumn fx:id="idCol" prefWidth="75.0" text="id" />
+            <TableColumn fx:id="nameCol" prefWidth="75.0" text="Name" />
+            <TableColumn fx:id="quantityCol" prefWidth="75.0" text="Quantity" />
+            <TableColumn fx:id="priceCol" prefWidth="75.0" text="Price" />
+            <TableColumn fx:id="totalValueCol" prefWidth="75.0" text="Total Value" />
+            <TableColumn fx:id="expiryCol" prefWidth="75.0" text="Expiry" />
+        </columns>
+      </TableView>
+      <ComboBox fx:id="filterStockComboBox" layoutX="427.0" layoutY="64.0" prefWidth="150.0" />
+      <Label layoutX="364.0" layoutY="68.0" text="Stock:" />
+   </children>
+</AnchorPane>

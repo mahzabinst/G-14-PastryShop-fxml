@@ -4,7 +4,7 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 
-public abstract class InventoryItem implements Serializable {
+public abstract class InventoryItem implements Expirable, Serializable {
     private static final long serialVersionUID = 1L;
     public static final int LOW_STOCK_LIMIT = 10;
 
@@ -36,6 +36,11 @@ public abstract class InventoryItem implements Serializable {
     }
 
     public abstract double calculateValuation();
+
+    @Override
+    public boolean checkExpiryStatus() {
+        return stockBatches.stream().anyMatch(StockBatch::isBatchExpired);
+    }
 
     public void addStockBatch(StockBatch batch) {
         if (batch != null) {
@@ -90,11 +95,6 @@ public abstract class InventoryItem implements Serializable {
     public boolean isNewlyAdded() {
         return newlyAdded;
     }
-
-    public void setNewlyAdded(boolean newlyAdded) {
-        this.newlyAdded = newlyAdded;
-    }
-
     public boolean isLowStock() {
         return quantity <= LOW_STOCK_LIMIT;
     }

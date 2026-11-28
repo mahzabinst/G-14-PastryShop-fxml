@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.gluonhq.charm.glisten.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="572.0" prefWidth="707.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.CashierGoal7Controller">
+   <children>
+      <ComboBox fx:id="goal7FilterComboBox" layoutX="147.0" layoutY="28.0" prefWidth="150.0" />
+      <Label layoutX="43.0" layoutY="32.0" text="CounterSaleBill:" />
+      <Label layoutX="43.0" layoutY="74.0" text="Search:" />
+      <TextField fx:id="goal7SearchField" layoutX="126.0" layoutY="70.0" />
+      <Label layoutX="43.0" layoutY="122.0" text="Comment:" />
+      <TextField fx:id="goal7CommentField" layoutX="126.0" layoutY="118.0" />
+      <DatePicker fx:id="goal7DatePicker" layoutX="114.0" layoutY="158.0" />
+      <Label layoutX="57.0" layoutY="162.0" text="Date:" />
+      <Button layoutX="59.0" layoutY="229.0" mnemonicParsing="false" onAction="#handleGoal7RecordButtonOnAction" text="Record" />
+      <Button layoutX="311.0" layoutY="229.0" mnemonicParsing="false" onAction="#handleGoal7LoadButtonOnAction" text="Load Data" />
+      <Button layoutX="184.0" layoutY="229.0" mnemonicParsing="false" onAction="#handleGoal7FilterButtonOnAction" text="Filter" />
+      <Button layoutX="473.0" layoutY="229.0" mnemonicParsing="false" onAction="#handleGoal7ResetButtonOnAction" text="Reset" />
+      <Label fx:id="goal7StatusLabel" layoutX="222.0" layoutY="286.0" prefHeight="17.0" prefWidth="123.0" text="Status" />
+      <TableView layoutX="84.0" layoutY="331.0" prefHeight="200.0" prefWidth="430.0">
+        <columns>
+          <TableColumn fx:id="g7FilterCol" prefWidth="105.33333587646484" text="Filter" />
+          <TableColumn fx:id="g7SearchCol" prefWidth="103.99998474121094" text="Search" />
+            <TableColumn fx:id="g7CommentCol" prefWidth="97.33331298828125" text="Comment" />
+            <TableColumn fx:id="g7DateCol" prefWidth="125.33328247070312" text="Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
