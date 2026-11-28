@@ -1,6 +1,8 @@
 package oop.iub.g14pastryshop.nonuser;
 
 import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
 
 public abstract class InventoryItem implements Serializable {
     private static final long serialVersionUID = 1L;
@@ -13,6 +15,7 @@ public abstract class InventoryItem implements Serializable {
     protected double unitPrice;
     protected String conditionStatus;
     protected boolean newlyAdded;
+    protected final List<StockBatch> stockBatches = new ArrayList<>();
 
     protected InventoryItem(
             String itemID,
@@ -28,11 +31,21 @@ public abstract class InventoryItem implements Serializable {
         this.name = name;
         this.quantity = quantity;
         this.unitPrice = unitPrice;
-        this.conditionStatus = (conditionStatus == null || conditionStatus.isBlank()) ? "Normal" : conditionStatus;
+        this.conditionStatus = (conditionStatus == null || conditionStatus.isBlank()) ? "Good" : conditionStatus;
         this.newlyAdded = newlyAdded;
     }
 
     public abstract double calculateValuation();
+
+    public void addStockBatch(StockBatch batch) {
+        if (batch != null) {
+            stockBatches.add(batch);
+        }
+    }
+
+    public List<StockBatch> getStockBatches() {
+        return stockBatches;
+    }
 
     public String getItemID() {
         return itemID;
@@ -88,6 +101,6 @@ public abstract class InventoryItem implements Serializable {
 
     @Override
     public String toString() {
-        return name + " [" + sku + "] | Qty: " + quantity + " | Price: " + unitPrice + " | Status: " + conditionStatus;
+        return name + " [" + sku + "]";
     }
 }

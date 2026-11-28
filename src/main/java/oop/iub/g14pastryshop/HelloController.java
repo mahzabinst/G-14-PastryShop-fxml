@@ -1,6 +1,5 @@
 package oop.iub.g14pastryshop;
 
-import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
@@ -10,7 +9,8 @@ import javafx.scene.control.ListView;
 import javafx.scene.control.TextField;
 import oop.iub.g14pastryshop.nonuser.InventoryItem;
 import oop.iub.g14pastryshop.nonuser.RawIngredient;
-import oop.iub.g14pastryshop.user.User;
+import oop.iub.g14pastryshop.FileRepository;
+import oop.iub.g14pastryshop.user.InventoryManager;
 
 public class HelloController {
     @FXML
@@ -24,7 +24,7 @@ public class HelloController {
     @FXML
     private ListView<String> ingredientListView;
 
-    private final User currentUser = new User("InventoryManager", "Manager");
+    private final InventoryManager inventoryManager = new InventoryManager("InventoryManager", "Manager");
     private final List<RawIngredient> ingredientList = new ArrayList<>();
     private final List<InventoryItem> allItems = new ArrayList<>();
     private List<RawIngredient> displayedIngredients = new ArrayList<>();
@@ -49,28 +49,31 @@ public class HelloController {
 
         String id = "RAW-" + UUID.randomUUID().toString().substring(0, 6);
         String sku = name.toUpperCase().replaceAll("\\s+", "-") + "-" + (ingredientList.size() + 1);
+
         RawIngredient ingredient = new RawIngredient(
                 id,
                 sku,
                 name,
-                "DefaultSupplier",
-                price,
                 quantity,
-                LocalDate.now().plusDays(14),
+                price,
                 "Normal",
-                true
+                true,
+                "DefaultSupplier",
+                quantity
         );
 
         ingredientList.add(ingredient);
         allItems.add(ingredient);
-        FileRepository.saveStock(new ArrayList<>(allItems));
+        inventoryManager.addItem(ingredient);
+
+        persistStock();
         refreshListView(ingredientList);
 
         double total = ingredient.calculateValuation();
         welcomeText.setText(name + " | Price: " + ingredient.getUnitPrice()
                 + " | Qty: " + ingredient.getQuantity()
                 + " | Total: " + total
-                + " | User: " + currentUser);
+                + " | User: " + inventoryManager);
 
         skuField.clear();
         quantityField.clear();
@@ -87,17 +90,43 @@ public class HelloController {
             }
         }
         refreshListView(filtered);
-        welcomeText.setText("Showing " + filtered.size() + " damaged/spoiled/rotten item(s) | User: " + currentUser);
+        welcomeText.setText("Showing " + filtered.size() + " damaged/spoiled/rotten item(s) | User: " + inventoryManager);
+    }
+
+    @FXML
+    protected void onFilterLowStock() {
+        List<RawIngredient> filtered = new ArrayList<>();
+        for (RawIngredient raw : ingredientList) {
+            if (raw.isLowStock()) {
+                filtered.add(raw);
+            }
+        }
+        refreshListView(filtered);
+        welcomeText.setText("Showing " + filtered.size() + " low-stock item(s) | User: " + inventoryManager);
     }
 
     @FXML
     protected void onShowAllIngredients() {
         refreshListView(ingredientList);
-        welcomeText.setText("Showing all " + ingredientList.size() + " item(s) | User: " + currentUser);
+        welcomeText.setText("Showing all " + ingredientList.size() + " item(s) | User: " + inventoryManager);
     }
 
     @FXML
     protected void onMarkSelectedSpoiled() {
+        updateSelectedStatus("Spoiled");
+    }
+
+    @FXML
+    protected void onMarkSelectedDamaged() {
+        updateSelectedStatus("Damaged");
+    }
+
+    @FXML
+    protected void onMarkSelectedRotten() {
+        updateSelectedStatus("Rotten");
+    }
+
+    private void updateSelectedStatus(String newStatus) {
         if (ingredientListView == null) {
             return;
         }
@@ -108,28 +137,37 @@ public class HelloController {
         }
 
         RawIngredient target = displayedIngredients.get(idx);
-        target.setConditionStatus("Spoiled");
+        target.setConditionStatus(newStatus);
         target.setQuantity(Math.max(0.0, target.getQuantity() - 1.0));
-        FileRepository.saveStock(new ArrayList<>(allItems));
+        target.setQuantityKg(Math.max(0.0, target.getQuantityKg() - 1.0));
+
+        persistStock();
         refreshListView(displayedIngredients);
-        welcomeText.setText("Marked " + target.getName() + " as Spoiled | User: " + currentUser);
+        welcomeText.setText("Marked " + target.getName() + " as " + newStatus + " | User: " + inventoryManager);
     }
 
     @FXML
     public void initialize() {
         ArrayList<InventoryItem> loadedItems = FileRepository.loadStock();
         allItems.clear();
-        allItems.addAll(loadedItems);
+        if (loadedItems != null) {
+            allItems.addAll(loadedItems);
+        }
 
         ingredientList.clear();
-        for (InventoryItem item : loadedItems) {
+        for (InventoryItem item : allItems) {
+            inventoryManager.addItem(item);
             if (item instanceof RawIngredient raw) {
                 ingredientList.add(raw);
             }
         }
 
-        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) from storage. | User: " + currentUser);
+        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) from storage. | User: " + inventoryManager);
         refreshListView(ingredientList);
+    }
+
+    private void persistStock() {
+        FileRepository.saveStock(new ArrayList<>(allItems));
     }
 
     private void refreshListView(List<RawIngredient> itemsToShow) {
@@ -139,7 +177,8 @@ public class HelloController {
         }
         ingredientListView.getItems().clear();
         for (RawIngredient raw : displayedIngredients) {
-            ingredientListView.getItems().add(raw.toString());
+            String status = raw.getConditionStatus() == null ? "Normal" : raw.getConditionStatus();
+            ingredientListView.getItems().add(raw.toString() + " - Qty: " + raw.getQuantity() + " (" + status + ")");
         }
     }
 }

@@ -1,48 +1,38 @@
 package oop.iub.g14pastryshop;
-
-import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.util.ArrayList;
-import java.util.List;
 import oop.iub.g14pastryshop.nonuser.InventoryItem;
 
 public class FileRepository {
-    private static final String FILE_PATH = "inventory_data.bin";
+    private static final String FILE_PATH = "inventory_data_v2.bin";
 
-    public static boolean saveStock(List<InventoryItem> items) {
-        File file = new File(FILE_PATH);
-        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(file))) {
+    public static void saveStock(ArrayList<InventoryItem> items) {
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(FILE_PATH))) {
             oos.writeObject(items);
-            return true;
         } catch (IOException e) {
             e.printStackTrace();
-            return false;
         }
     }
 
     @SuppressWarnings("unchecked")
     public static ArrayList<InventoryItem> loadStock() {
-        File file = new File(FILE_PATH);
-        if (!file.exists()) {
-            return new ArrayList<>();
-        }
-        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(FILE_PATH))) {
             Object obj = ois.readObject();
-            if (obj instanceof List<?> list) {
+            if (obj instanceof ArrayList<?> list) {
                 ArrayList<InventoryItem> result = new ArrayList<>();
-                for (Object item : list) {
-                    if (item instanceof InventoryItem inv) {
-                        result.add(inv);
+                for (Object element : list) {
+                    if (element instanceof InventoryItem item) {
+                        result.add(item);
                     }
                 }
                 return result;
             }
         } catch (IOException | ClassNotFoundException e) {
-            e.printStackTrace();
+            // First run or missing file: start with empty list
         }
         return new ArrayList<>();
     }

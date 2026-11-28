@@ -1,31 +1,25 @@
 package oop.iub.g14pastryshop.nonuser;
 
-import java.time.LocalDate;
-
 public class RawIngredient extends InventoryItem implements Expirable {
     private static final long serialVersionUID = 1L;
 
-    private final String supplierName;
-    private final double unitPrice;
-    private final double quantityKg;
-    private LocalDate expiryDate;
+    private String supplierName;
+    private double quantityKg;
 
     public RawIngredient(
             String itemID,
             String sku,
             String name,
-            String supplierName,
+            double quantity,
             double unitPrice,
-            double quantityKg,
-            LocalDate expiryDate,
             String conditionStatus,
-            boolean newlyAdded
+            boolean newlyAdded,
+            String supplierName,
+            double quantityKg
     ) {
-        super(itemID, sku, name, quantityKg, unitPrice, conditionStatus, newlyAdded);
+        super(itemID, sku, name, quantity, unitPrice, conditionStatus, newlyAdded);
         this.supplierName = supplierName;
-        this.unitPrice = unitPrice;
         this.quantityKg = quantityKg;
-        this.expiryDate = expiryDate;
     }
 
     public double calculateIngreCost() {
@@ -33,44 +27,33 @@ public class RawIngredient extends InventoryItem implements Expirable {
     }
 
     @Override
-    public double calculateValuation() {
-        return calculateIngreCost();
+    public boolean checkExpiryStatus() {
+        for (StockBatch batch : stockBatches) {
+            if (batch.isBatchExpired()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     @Override
-    public boolean checkExpiryStatus() {
-        if (expiryDate == null) {
-            return false;
-        }
-        return !expiryDate.isAfter(LocalDate.now());
+    public double calculateValuation() {
+        return calculateIngreCost();
     }
 
     public String getSupplierName() {
         return supplierName;
     }
 
-    @Override
-    public double getUnitPrice() {
-        return unitPrice;
+    public void setSupplierName(String supplierName) {
+        this.supplierName = supplierName;
     }
 
     public double getQuantityKg() {
         return quantityKg;
     }
 
-    public LocalDate getExpiryDate() {
-        return expiryDate;
-    }
-
-    public void setExpiryDate(LocalDate expiryDate) {
-        this.expiryDate = expiryDate;
-    }
-
-    @Override
-    public String toString() {
-        return name + " | Qty: " + quantity + " | Price: " + unitPrice
-                + " | Expiry: " + expiryDate
-                + " | Health: " + conditionStatus
-                + " | New: " + (newlyAdded ? "Yes" : "No");
+    public void setQuantityKg(double quantityKg) {
+        this.quantityKg = quantityKg;
     }
 }
