@@ -110,7 +110,7 @@ public abstract class OutletStore implements Serializable, Auditable {
 
     /// /need to override the isTaxPaid inherited method ////
     /// why override ? --> inherited method don't have body , but OutletStore had to return at least a T/F
-    /// if OutletStore has this override , the subclasses can inherit
+    /// if OutletStore has this override , the subclasses can inherit,
     @Override
     public boolean isTaxPaid(){
         return this.taxPaid;

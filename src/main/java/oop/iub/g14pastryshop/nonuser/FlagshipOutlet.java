@@ -17,7 +17,7 @@ public class FlagshipOutlet extends OutletStore  {
     public FlagshipOutlet(String storeId, String managerId, String cityZone, String paymentMethod, double totalRevenue, double wastageCost, LocalDate reportDate, boolean taxPaid, String flagshipRegId, WastageReport wastageReport) {
         ///OutletStore's parameterized constructor is called at first
         super(storeId, managerId, cityZone, paymentMethod, totalRevenue, wastageCost, reportDate, taxPaid);
-        /// secondly the flagships own field are set as arguments
+        /// secondly the flagships "own fields" are also set as arguments
         this.flagshipRegId = flagshipRegId;
         this.wastageReport = wastageReport;
     }
@@ -66,7 +66,7 @@ public class FlagshipOutlet extends OutletStore  {
         return "Store Id='" + this.storeId + '\'' +
                 ", Outlet Type='Flagship'" +
                 ", License No='" + this.flagshipRegId + '\'' +
-                ", Net Profit=" + this.calculateNetProfit() +
+                ", Net Profit= TAKA " + this.calculateNetProfit() +
                 ", Tax Paid=" + this.isTaxPaid();}
 
 
