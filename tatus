@@ -1,0 +1,31 @@
+[33mcommit 2f264f88d0e4c46b4847da87497d505ea9432a5e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32m2411740[m[33m, [m[1;31morigin/2411740[m[33m)[m
+Author: Mahfuja Maliha <mahfujamaliha01@gmail.com>
+Date:   Sun Nov 29 04:54:20 2026 +0600
+
+    Update cashier goals UI and transaction handling
+
+ .../iub/g14pastryshop/nonuser/InventoryItem.java   | 12 [32m++[m[31m---[m
+ .../oop/iub/g14pastryshop/CashierGoal1.fxml        | 44 [32m+++++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal2.fxml        | 41 [32m+++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal3.fxml        | 38 [32m++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal4.fxml        | 36 [32m+++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal5.fxml        | 37 [32m++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal6.fxml        | 39 [32m+++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal7.fxml        | 37 [32m++++++++++++++++[m
+ .../oop/iub/g14pastryshop/CashierGoal8.fxml        | 37 [32m++++++++++++++++[m
+ .../oop/iub/g14pastryshop/InventoryManager.fxml    | 51 [32m++++++++++++++++++++++[m
+ 10 files changed, 366 insertions(+), 6 deletions(-)
+
+[33mcommit 5181e9c930b3083d8b6eee1f0f4095041cc5a747[m
+Author: Mahfuja Maliha <mahfujamaliha01@gmail.com>
+Date:   Sun Nov 29 00:20:54 2026 +0600
+
+    Complete cashier file handling and persistence
+
+ data/cashier_transactions.dat                      | Bin [31m0[m -> [32m424[m bytes
+ .../oop/iub/g14pastryshop/CashierController.java   | 267 [32m+++++++++++++++++++++[m
+ .../java/oop/iub/g14pastryshop/FileRepository.java |  17 [32m+[m[31m-[m
+ .../oop/iub/g14pastryshop/HelloApplication.java    |   8 [32m+[m[31m-[m
+ .../oop/iub/g14pastryshop/HelloController.java     |  45 [32m++[m[31m--[m
+ .../oop/iub/g14pastryshop/cashier-view.fxml        |  40 [32m+++[m
+ 6 files changed, 345 insertions(+), 32 deletions(-)
