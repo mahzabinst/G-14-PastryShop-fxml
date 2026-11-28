@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U9_G1_DailyOrderCountController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <children>
+        <Label text="Goal 1: Check Daily Amount of Orders Count"><font><Font name="System Bold" size="18.0"/></font></Label>
+        <HBox spacing="10.0" alignment="CENTER_LEFT">
+            <DatePicker fx:id="filterDatePicker" promptText="Select Delivery Date"/>
+            <Button text="Count Orders for Date" onAction="#handleCountOrders"/>
+            <Button text="Show All Orders" onAction="#handleShowAll"/>
+        </HBox>
+        <Label fx:id="countSummaryLabel" text="Total Orders in Queue: 0" style="-fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #2c3e50;"/>
+        <TableView fx:id="ordersTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="taskIdCol" text="Task ID" prefWidth="130"/>
+                <TableColumn fx:id="orderIdCol" text="Order ID" prefWidth="130"/>
+                <TableColumn fx:id="dateCol" text="Delivery Date" prefWidth="140"/>
+                <TableColumn fx:id="statusCol" text="Status" prefWidth="150"/>
+                <TableColumn fx:id="hoursCol" text="Est. Hours" prefWidth="120"/>
+            </columns>
+        </TableView>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </children>
+</VBox>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U10_G1_DailyProductionBatchController">
+    <padding><Insets bottom="20.0" left="20.0" right="20.0" top="20.0" /></padding>
+    <children>
+        <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="User 10 - Goal 1: Log Daily Production Batch" />
+        <GridPane hgap="10.0" vgap="10.0">
+            <children>
+                <Label text="Log ID:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <TextField fx:id="logIdField" promptText="e.g., LOG-101" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                <Label text="Staff In Charge:" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                <TextField fx:id="staffField" promptText="e.g., Chef Karim" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+                <Label text="Batch Number:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <TextField fx:id="batchNumField" promptText="e.g., B-01" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <Label text="Recipe Name:" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                <TextField fx:id="recipeField" promptText="e.g., Red Velvet Cake" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+                <Label text="Batch Quantity:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                <TextField fx:id="qtyField" promptText="e.g., 15" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            </children>
+        </GridPane>
+        <HBox spacing="10.0">
+            <children>
+                <Button onAction="#handleSaveBatch" style="-fx-background-color: #d4edda;" text="Save Production Batch" />
+                <Label fx:id="msgLabel" style="-fx-text-fill: green; -fx-font-weight: bold;" />
+            </children>
+        </HBox>
+        <TableView fx:id="batchTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="idCol" prefWidth="100.0" text="Log ID" />
+                <TableColumn fx:id="staffCol" prefWidth="150.0" text="Staff" />
+                <TableColumn fx:id="qtyCol" prefWidth="100.0" text="Quantity" />
+                <TableColumn fx:id="costCol" prefWidth="130.0" text="Op. Cost (BDT)" />
+                <TableColumn fx:id="statusCol" prefWidth="150.0" text="Status" />
+            </columns>
+        </TableView>
+        <Button onAction="#goBack" text="Back to Kitchen Head Dashboard" />
+    </children>
+</VBox>

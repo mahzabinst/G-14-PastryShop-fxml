@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U9_G2_SetOrderPriorityController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <children>
+        <Label text="Goal 2: Set Order Priority by Deadline &amp; Event"><font><Font name="System Bold" size="18.0"/></font></Label>
+        <HBox spacing="10.0">
+            <ComboBox fx:id="taskComboBox" promptText="Select Task ID" prefWidth="180"/>
+            <ComboBox fx:id="eventTypeCombo" promptText="Event Type" prefWidth="160"/>
+            <ComboBox fx:id="priorityCombo" promptText="Priority Level" prefWidth="150"/>
+            <Button text="Assign Priority" onAction="#handleSetPriority"/>
+        </HBox>
+        <Label fx:id="statusMsgLabel" text="Select an order and assign HIGH / MEDIUM / LOW priority."/>
+        <TableView fx:id="priorityTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="taskIdCol" text="Task ID" prefWidth="140"/>
+                <TableColumn fx:id="orderIdCol" text="Order ID" prefWidth="140"/>
+                <TableColumn fx:id="deadlineCol" text="Deadline" prefWidth="150"/>
+                <TableColumn fx:id="priorityStatusCol" text="Current Status / Priority" prefWidth="250"/>
+            </columns>
+        </TableView>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </children>
+</VBox>

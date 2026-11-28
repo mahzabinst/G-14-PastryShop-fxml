@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="oop.iub.g14pastryshop.Somiya.U10_G8_DailyKitchenSummaryController">
+    <padding><Insets bottom="20.0" left="20.0" right="20.0" top="20.0" /></padding>
+    <children>
+        <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="User 10 - Goal 8: Generate Daily Kitchen Summary" />
+        <HBox spacing="15.0" alignment="CENTER_LEFT">
+            <children>
+                <Button onAction="#handleGenerateSummary" style="-fx-background-color: #d1ecf1;" text="Calculate Daily Totals" />
+                <Label fx:id="totalLogsLabel" style="-fx-font-weight: bold;" text="Total Logs: 0" />
+                <Label fx:id="totalCostLabel" style="-fx-font-weight: bold; -fx-text-fill: #0056b3;" text="Total Operational Cost: 0.0 BDT" />
+            </children>
+        </HBox>
+        <TableView fx:id="summaryTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="idCol" prefWidth="100.0" text="Log ID" />
+                <TableColumn fx:id="staffCol" prefWidth="140.0" text="Staff" />
+                <TableColumn fx:id="costCol" prefWidth="130.0" text="Op. Cost (BDT)" />
+                <TableColumn fx:id="statusCol" prefWidth="310.0" text="Current Status" />
+            </columns>
+        </TableView>
+        <Button onAction="#goBack" text="Back to Kitchen Head Dashboard" />
+    </children>
+</VBox>

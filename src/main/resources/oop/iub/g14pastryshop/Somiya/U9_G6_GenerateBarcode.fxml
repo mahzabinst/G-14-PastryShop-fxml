@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U9_G6_GenerateBarcodeController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <children>
+        <Label text="Goal 6: Generate Unique Tracking Barcode"><font><Font name="System Bold" size="18.0"/></font></Label>
+        <HBox spacing="10.0">
+            <ComboBox fx:id="taskCombo" promptText="Select Task ID" prefWidth="200"/>
+            <Button text="Generate Barcode" onAction="#handleGenerateBarcode"/>
+        </HBox>
+        <Label fx:id="barcodeResultLabel" text="[ BARCODE WILL APPEAR HERE ]" style="-fx-font-family: 'Courier New'; -fx-font-size: 20px; -fx-font-weight: bold; -fx-padding: 10; -fx-border-color: black;"/>
+        <TableView fx:id="barcodeTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="taskIdCol" text="Task ID" prefWidth="150"/>
+                <TableColumn fx:id="orderIdCol" text="Order ID" prefWidth="150"/>
+                <TableColumn fx:id="barcodeCol" text="Generated Barcode" prefWidth="350"/>
+            </columns>
+        </TableView>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </children>
+</VBox>

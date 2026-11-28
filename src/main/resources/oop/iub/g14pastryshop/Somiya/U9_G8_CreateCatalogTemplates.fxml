@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U9_G8_CreateCatalogTemplatesController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <children>
+        <Label text="Goal 8: Create Standard Cake Catalog Templates"><font><Font name="System Bold" size="18.0"/></font></Label>
+        <HBox spacing="10.0">
+            <TextField fx:id="taskIdField" promptText="Task ID (e.g. T-201)" prefWidth="150"/>
+            <TextField fx:id="orderIdField" promptText="Order ID (e.g. ORD-901)" prefWidth="160"/>
+            <TextField fx:id="catalogCodeField" promptText="Catalog Code (e.g. CAT-BDAY01)" prefWidth="200"/>
+            <Button text="Add Standard Catalog Task" onAction="#handleAddCatalog"/>
+        </HBox>
+        <Label fx:id="catalogMsgLabel" text="Creates a StandardCatalogCakeTask and saves to binary catalog."/>
+        <TableView fx:id="catalogTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="idCol" text="Task ID" prefWidth="150"/>
+                <TableColumn fx:id="orderCol" text="Order ID" prefWidth="150"/>
+                <TableColumn fx:id="barcodeCol" text="Catalog Barcode" prefWidth="220"/>
+                <TableColumn fx:id="statusCol" text="Status" prefWidth="160"/>
+            </columns>
+        </TableView>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </children>
+</VBox>

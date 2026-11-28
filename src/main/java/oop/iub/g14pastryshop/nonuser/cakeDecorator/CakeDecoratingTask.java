@@ -44,4 +44,12 @@ public abstract class CakeDecoratingTask implements BarcodeGeneratable, Serializ
     public String toString() {
         return "Task: " + taskId + " | Customer: " + customerName + " | Status: " + status;
     }
+    public String getOrderId() {
+        return customerName;
+    }
+
+    public LocalDate getDeliveryDate() {
+        return deliveryDeadline;
+    }
+
 }

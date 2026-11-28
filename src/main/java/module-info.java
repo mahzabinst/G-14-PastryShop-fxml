@@ -12,5 +12,6 @@ module oop.iub.g14pastryshop {
 
     opens oop.iub.g14pastryshop.nonuser.kitchenHead to javafx.base;
     opens oop.iub.g14pastryshop.nonuser.cakeDecorator to javafx.base;
+    opens oop.iub.g14pastryshop.Somiya to javafx.fxml, javafx.base;
 
 }

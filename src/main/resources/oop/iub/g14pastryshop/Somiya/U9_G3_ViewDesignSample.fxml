@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.Somiya.U9_G3_ViewDesignSampleController">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+    <children>
+        <Label text="Goal 3: View Customer Design Sample Picture"><font><Font name="System Bold" size="18.0"/></font></Label>
+        <HBox spacing="10.0">
+            <ComboBox fx:id="orderCombo" promptText="Select Order / Task ID" prefWidth="200"/>
+            <Button text="Browse Sample Image" onAction="#handleLoadImage"/>
+        </HBox>
+        <Label fx:id="orderDetailsLabel" text="Order Details: Select an order to inspect reference design." style="-fx-font-weight: bold;"/>
+        <ImageView fx:id="sampleImageView" fitHeight="280.0" fitWidth="450.0" preserveRatio="true"/>
+        <Button text="Back to Dashboard" onAction="#goBack"/>
+    </children>
+</VBox>

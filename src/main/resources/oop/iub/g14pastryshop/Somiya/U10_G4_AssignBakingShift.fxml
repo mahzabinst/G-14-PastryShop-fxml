@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12.0" prefHeight="550.0" prefWidth="750.0"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="oop.iub.g14pastryshop.Somiya.U10_G4_AssignBakingShiftController">
+    <padding><Insets bottom="20.0" left="20.0" right="20.0" top="20.0" /></padding>
+    <children>
+        <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="User 10 - Goal 4: Assign Baking Shift &amp; Staff" />
+        <HBox spacing="10.0" alignment="CENTER_LEFT">
+            <children>
+                <Label text="Log ID:" />
+                <ComboBox fx:id="logCombo" prefWidth="150.0" />
+                <TextField fx:id="newStaffField" promptText="Assign Staff Name" />
+                <ComboBox fx:id="shiftCombo" prefWidth="150.0" />
+                <Button onAction="#handleAssignShift" style="-fx-background-color: #d1ecf1;" text="Assign Shift" />
+            </children>
+        </HBox>
+        <Label fx:id="msgLabel" style="-fx-text-fill: #0c5460; -fx-font-weight: bold;" />
+        <TableView fx:id="shiftTable" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="idCol" prefWidth="110.0" text="Log ID" />
+                <TableColumn fx:id="staffCol" prefWidth="180.0" text="Assigned Staff" />
+                <TableColumn fx:id="statusCol" prefWidth="350.0" text="Shift &amp; Status" />
+            </columns>
+        </TableView>
+        <Button onAction="#goBack" text="Back to Kitchen Head Dashboard" />
+    </children>
+</VBox>
