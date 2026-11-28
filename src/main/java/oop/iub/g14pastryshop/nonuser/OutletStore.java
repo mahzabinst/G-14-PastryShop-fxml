@@ -25,7 +25,7 @@ public abstract class OutletStore implements Serializable, Auditable {
 
     ///parameterized
 
-    public OutletStore(String storeId, String managerId, String cityZone, String paymentMethod, double totalRevenue, double wastageCost, LocalDate reportDate,boolean taxPaid ) {
+    public OutletStore(String storeId, String managerId, String cityZone, String paymentMethod, double totalRevenue, double wastageCost, LocalDate reportDate, boolean taxPaid) {
         this.storeId = storeId;
         this.managerId = managerId;
         this.cityZone = cityZone;
@@ -33,7 +33,7 @@ public abstract class OutletStore implements Serializable, Auditable {
         this.totalRevenue = totalRevenue;
         this.wastageCost = wastageCost;
         this.reportDate = reportDate;
-        this.taxPaid= taxPaid;
+        this.taxPaid = taxPaid;
     }
 
     /////abstract method for flagship and std outlet///////
@@ -122,4 +122,4 @@ public abstract class OutletStore implements Serializable, Auditable {
 
 
 
-}
+
