@@ -1,11 +1,16 @@
 package oop.iub.g14pastryshop;
+import oop.iub.g14pastryshop.nonuser.InventoryItem;
+import oop.iub.g14pastryshop.user.CashierTransaction;
+
+import java.io.EOFException;
+import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.util.ArrayList;
-import oop.iub.g14pastryshop.nonuser.InventoryItem;
+import java.util.List;
 
 public class FileRepository {
     private static final String FILE_PATH = "inventory_data_v2.bin";
@@ -15,6 +20,37 @@ public class FileRepository {
             oos.writeObject(items);
         } catch (IOException e) {
             e.printStackTrace();
+        }
+    }
+    private static final String CASHIER_TRANSACTIONS_FILE = "data/cashier_transactions.dat";
+
+    public void saveCashierTransactions(List<CashierTransaction> transactions) throws IOException {
+        File file = new File(CASHIER_TRANSACTIONS_FILE);
+        File parentDir = file.getParentFile();
+        if (parentDir != null && !parentDir.exists()) {
+            parentDir.mkdirs();
+        }
+
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(file))) {
+            oos.writeObject(transactions != null ? new ArrayList<>(transactions) : new ArrayList<>());
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    public List<CashierTransaction> loadCashierTransactions() throws IOException, ClassNotFoundException {
+        File file = new File(CASHIER_TRANSACTIONS_FILE);
+        if (!file.exists()) {
+            return new ArrayList<>();
+        }
+
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(file))) {
+            Object obj = ois.readObject();
+            if (obj instanceof List<?>) {
+                return (List<CashierTransaction>) obj;
+            }
+            return new ArrayList<>();
+        } catch (EOFException e) {
+            return new ArrayList<>();
         }
     }
 

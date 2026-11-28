@@ -1,0 +1,17 @@
+[33mcommit 368e3448c7a7fcf8afe7d61f922386f352e4ab2f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32m2411740[m[33m, [m[1;31morigin/2411740[m[33m)[m
+Author: Mahfuja Maliha <mahfujamaliha01@gmail.com>
+Date:   Sat Nov 28 20:16:42 2026 +0600
+
+    Implement Cashier order and billing calculation methods
+
+[33mcommit e4232f699851477becb452e10490d54d49510f9d[m
+Author: Mahfuja Maliha <mahfujamaliha01@gmail.com>
+Date:   Sat Nov 28 19:50:15 2026 +0600
+
+    Add Cashier class extending User
+
+[33mcommit 567a5af064acf282f3806be35225b4585f32ddd2[m
+Author: Mahfuja Maliha <mahfujamaliha01@gmail.com>
+Date:   Sat Nov 28 15:25:08 2026 +0600
+
+    Complete Inventory Manager module

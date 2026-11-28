@@ -1,7 +1,9 @@
 package oop.iub.g14pastryshop;
 
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.UUID;
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
@@ -9,7 +11,7 @@ import javafx.scene.control.ListView;
 import javafx.scene.control.TextField;
 import oop.iub.g14pastryshop.nonuser.InventoryItem;
 import oop.iub.g14pastryshop.nonuser.RawIngredient;
-import oop.iub.g14pastryshop.FileRepository;
+import oop.iub.g14pastryshop.user.Cashier;
 import oop.iub.g14pastryshop.user.InventoryManager;
 
 public class HelloController {
@@ -25,6 +27,7 @@ public class HelloController {
     private ListView<String> ingredientListView;
 
     private final InventoryManager inventoryManager = new InventoryManager("InventoryManager", "Manager");
+    private final Cashier cashier = new Cashier("Cashier");
     private final List<RawIngredient> ingredientList = new ArrayList<>();
     private final List<InventoryItem> allItems = new ArrayList<>();
     private List<RawIngredient> displayedIngredients = new ArrayList<>();
@@ -78,6 +81,68 @@ public class HelloController {
         skuField.clear();
         quantityField.clear();
         priceField.clear();
+    }
+
+    @FXML
+    protected void onConfirmCashierOrder() {
+        String itemName = skuField.getText().trim();
+        if (itemName.isEmpty()) {
+            welcomeText.setText("Please enter Item Name to confirm order.");
+            return;
+        }
+
+        int orderQty;
+        try {
+            orderQty = Integer.parseInt(quantityField.getText().trim());
+        } catch (NumberFormatException e) {
+            welcomeText.setText("Please enter a valid whole number for order Quantity.");
+            return;
+        }
+
+        Map<String, Double> priceCatalog = buildPriceCatalog();
+        try {
+            cashier.clearOrder();
+            cashier.addItemToOrder(itemName, orderQty);
+            double totalBill = cashier.calculateTotal(priceCatalog, 0.0);
+
+            ArrayList<InventoryItem> stockCopy = new ArrayList<>(allItems);
+            cashier.confirmOrder(stockCopy);
+
+            allItems.clear();
+            allItems.addAll(stockCopy);
+            syncRawIngredientList();
+            refreshListView(ingredientList);
+
+            welcomeText.setText("Order confirmed for " + itemName
+                    + " | Qty: " + orderQty
+                    + " | Total: " + totalBill);
+
+            skuField.clear();
+            quantityField.clear();
+            priceField.clear();
+        } catch (IllegalArgumentException | IllegalStateException e) {
+            cashier.clearOrder();
+            welcomeText.setText(e.getMessage());
+        }
+    }
+
+    private Map<String, Double> buildPriceCatalog() {
+        Map<String, Double> catalog = new LinkedHashMap<>();
+        for (InventoryItem item : allItems) {
+            if (item != null && item.getName() != null) {
+                catalog.put(item.getName(), item.getUnitPrice());
+            }
+        }
+        return catalog;
+    }
+
+    private void syncRawIngredientList() {
+        ingredientList.clear();
+        for (InventoryItem item : allItems) {
+            if (item instanceof RawIngredient raw) {
+                ingredientList.add(raw);
+            }
+        }
     }
 
     @FXML

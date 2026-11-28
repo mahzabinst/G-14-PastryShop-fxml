@@ -8,7 +8,10 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.HelloController">
+<VBox alignment="CENTER" spacing="10.0"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="oop.iub.g14pastryshop.HelloController">
     <padding>
         <Insets bottom="16.0" left="16.0" right="16.0" top="16.0"/>
     </padding>
@@ -25,6 +28,7 @@
         <Button text="Filter Damaged/Rotten" onAction="#onFilterDamagedOrRotten"/>
         <Button text="Mark Spoiled" onAction="#onMarkSelectedSpoiled"/>
         <Button text="Show All" onAction="#onShowAllIngredients"/>
+        <Button text="Confirm Order" onAction="#onConfirmCashierOrder"/>
     </HBox>
 
     <ListView fx:id="ingredientListView" prefHeight="160.0" prefWidth="360.0"/>
