@@ -1,4 +1,27 @@
 package oop.iub.g14pastryshop.user;
 
-public class BranchManager {
+public class BranchManager extends User{
+    private String branchManagerID; //{Primary}
+    private String branchId; // {Foreign}
+
+    public BranchManager(String branchManagerID, String branchId) {
+        this.branchManagerID = branchManagerID;
+        this.branchId = branchId;
+    }
+
+    public String getBranchManagerID() {
+        return branchManagerID;
+    }
+
+    public void setBranchManagerID(String branchManagerID) {
+        this.branchManagerID = branchManagerID;
+    }
+
+    public String getBranchId() {
+        return branchId;
+    }
+
+    public void setBranchId(String branchId) {
+        this.branchId = branchId;
+    }
 }

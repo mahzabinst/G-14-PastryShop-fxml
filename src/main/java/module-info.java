@@ -5,4 +5,8 @@ module oop.iub.g14pastryshop {
 
     opens oop.iub.g14pastryshop to javafx.fxml;
     exports oop.iub.g14pastryshop;
+    exports oop.iub.g14pastryshop.branchManager.controller;
+    opens oop.iub.g14pastryshop.branchManager.controller to javafx.fxml;
+    opens oop.iub.g14pastryshop.nonuser.branchManager to javafx.base;
+    opens oop.iub.g14pastryshop.branchManager.model to javafx.base;
 }

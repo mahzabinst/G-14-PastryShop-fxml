@@ -1,4 +1,7 @@
 package oop.iub.g14pastryshop.user;
 
-public class User {
+import java.io.Serializable;
+
+public class User implements Serializable {
+    private String userId;
 }

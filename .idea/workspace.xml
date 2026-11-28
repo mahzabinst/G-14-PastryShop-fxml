@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/DashboardViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/model/BranchActivity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/model/DeliveryAssignment.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u1_dashboardView.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/BranchActivity.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/DeliveryAssignment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/EmployeeShift.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/EmployeeShift.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/HygieneCheckable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryCheckable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryOrder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/ExpressDelivery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/ExpressDelivery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/StandardDelivery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/StandardDelivery.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/BranchManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/BranchManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/InHouseDeliveryDriver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/InHouseDeliveryDriver.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/User.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;nahinAlam101&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mahzabinst/G-14-PastryShop-fxml&quot;,
+    &quot;accountId&quot;: &quot;b799a440-3765-4816-8402-989b2d410de9&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MjqWQS88y3lGM9bpsb0ntBUvcT" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "2412448",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/hp/Downloads/G-14-PastryShop-fxml/G-14-PastryShop-fxml",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.keymap"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="oop.iub.g14pastryshop.nonuser.Utility" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="" />
+      <created>1795874355966</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795874355966</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

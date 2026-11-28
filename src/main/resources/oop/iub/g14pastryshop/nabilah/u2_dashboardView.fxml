@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="580.0" prefWidth="774.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.DashboardViewController">
+   <children>
+      <Button layoutX="61.0" layoutY="242.0" mnemonicParsing="false" onAction="#deliveryManagementButton" prefHeight="48.0" prefWidth="205.0" text="Delivery Management" />
+      <Button layoutX="59.0" layoutY="312.0" mnemonicParsing="false" onAction="#dailySalesAndOperationalSummaryButton" prefHeight="58.0" prefWidth="225.0" text="Daily Sales &amp; Operational Summary" />
+      <Button layoutX="421.0" layoutY="389.0" mnemonicParsing="false" onAction="#shiftManagementButton" prefHeight="42.0" prefWidth="206.0" text="Shift Management" />
+      <Button layoutX="61.0" layoutY="389.0" mnemonicParsing="false" onAction="#branchPromotionsButton" prefHeight="42.0" prefWidth="206.0" text="Branch Promotions" />
+      <Button layoutX="421.0" layoutY="320.0" mnemonicParsing="false" onAction="#staffAttendanceButton" prefHeight="42.0" prefWidth="206.0" text="Staff Attendance" />
+      <Button layoutX="61.0" layoutY="460.0" mnemonicParsing="false" onAction="#hygieneComplianceAuditButton" prefHeight="48.0" prefWidth="174.0" text="Hygiene Compliance Audit" />
+      <Button layoutX="427.0" layoutY="242.0" mnemonicParsing="false" onAction="#productAvailabilityButton" prefHeight="48.0" prefWidth="194.0" text="Product Availability" />
+      <Label fx:id="branchManagerLabel" alignment="CENTER" layoutX="158.0" layoutY="40.0" prefHeight="97.0" prefWidth="458.0" text="Branch Manager" textFill="#610d0d">
+         <font>
+            <Font size="39.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,5 +1,7 @@
 package oop.iub.g14pastryshop.nonuser.branchManager;
 
+import oop.iub.g14pastryshop.branchManager.model.BranchActivity;
+
 import java.time.LocalDate;
 
 public class EmployeeShift extends BranchActivity {
@@ -8,48 +10,22 @@ public class EmployeeShift extends BranchActivity {
     private int shiftHours;
     private double hourlyRate;
 
-    public EmployeeShift(String activityId, String branchId, String branchName, double baseCost, LocalDate activityDate, HygieneCheck hygieneCheck, String employeeId, String employeeName, int shiftHours, double hourlyRate) {
-        super(activityId, branchId, branchName, baseCost, activityDate, hygieneCheck);
+    public EmployeeShift(String activityId, String branchId, String branchName, LocalDate activityDate,
+                         String employeeId, String employeeName, int shiftHours, double hourlyRate) {
+        super(activityId, branchId, branchName, activityDate);
         this.employeeId = employeeId;
         this.employeeName = employeeName;
         this.shiftHours = shiftHours;
         this.hourlyRate = hourlyRate;
     }
+
     @Override
-    public double calculateTotalCost() {
-        return getBaseCost() + (shiftHours * hourlyRate);
-
-    }
-    @Override
-    public double getHygieneScore(){
-        if (getHygieneCheck() != null){
-            return getHygieneCheck().getHygieneScore();
-        } else{
-            return 85.0;
-        }
-    }
-    @Override
-    public boolean isHygienePassed(){
-        if (getHygieneScore() >= minPassScore) {
-            return true;
-        } else {
-            return false;
-        }
+    public double calculateOperationalCost() {
+        return shiftHours * hourlyRate;
     }
 
-    public String getEmployeeId() {
-        return employeeId;
-    }
-
-    public String getEmployeeName() {
-        return employeeName;
-    }
-
-    public int getShiftHours() {
-        return shiftHours;
-    }
-
-    public double getHourlyRate() {
-        return hourlyRate;
-    }
+    public String getEmployeeId() { return employeeId; }
+    public String getEmployeeName() { return employeeName; }
+    public int getShiftHours() { return shiftHours; }
+    public double getHourlyRate() { return hourlyRate; }
 }
