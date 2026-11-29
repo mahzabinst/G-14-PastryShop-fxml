@@ -1,4 +1,5 @@
 package oop.iub.g14pastryshop.user;
+import java.io.Serializable;
 
 public class BranchManager extends User implements Serializable{
     private String branchManagerID; //{Primary}
