@@ -5,7 +5,7 @@ import java.time.LocalDate;
 public class ExpenseRecord extends FinancialEntry{
     private static final double EXPENSE_VAT_RATE = 0.05;
 
-    private String receiptNumber;   // {unique}
+    private String receiptNumber;
     private String expenseType;
 
     public ExpenseRecord(String entryId, String category, double grossAmount, LocalDate transactionDate, String receiptNumber, String expenseType) {

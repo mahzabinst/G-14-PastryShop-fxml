@@ -3,7 +3,7 @@ package oop.iub.g14pastryshop.nonuser;
 import java.time.LocalDate;
 
 public abstract class FinancialEntry implements TaxCalculable {
-    private String entryId;            // {primary}
+    private String entryId;
     private String category;
     private double grossAmount;
     private LocalDate transactionDate;
@@ -55,6 +55,5 @@ public abstract class FinancialEntry implements TaxCalculable {
 
     public abstract double calculateNetTax();
 
-    /** Each subclass decides how its money affects profit. */
     public abstract double calculateNetFinancialImpact();
 }
