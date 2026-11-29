@@ -181,7 +181,7 @@ public class G1_View_Controller {
     public void backButton(ActionEvent actionEvent) throws IOException {
 
         navigate(actionEvent,
-                "/oop/iub/g14pastryshop/nabilah/u1_dashboardView.fxml");
+                "/oop/iub/g14pastryshop/nabilah/u7_dashboardView.fxml");
     }
 
     @javafx.fxml.FXML
@@ -228,7 +228,7 @@ public class G1_View_Controller {
             b.show();
 
             newStage(actionEvent,
-                    "/oop/iub/g14pastryshop/nabilah/u1_G1_Order_ReView.fxml");
+                    "/oop/iub/g14pastryshop/nabilah/u7_G1_Order_ReView.fxml");
 
         } catch (IOException e) {
 

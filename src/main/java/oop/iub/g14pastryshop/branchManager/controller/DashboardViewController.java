@@ -19,7 +19,7 @@ public class DashboardViewController
 
     @javafx.fxml.FXML
     public void dailySalesAndOperationalSummaryButton(ActionEvent actionEvent)throws IOException {
-        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u1_G3_viewSummary.fxml");
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G3_viewSummary.fxml");
     }
 
     @javafx.fxml.FXML
@@ -28,7 +28,7 @@ public class DashboardViewController
 
     @javafx.fxml.FXML
     public void deliveryManagementButton(ActionEvent actionEvent) throws IOException {
-        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u1_G1_View.fxml");
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G1_View.fxml");
     }
 
     @javafx.fxml.FXML
