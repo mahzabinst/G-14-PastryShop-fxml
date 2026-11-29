@@ -215,10 +215,13 @@ public class HelloController {
     }
 
     @FXML
+
     public void initialize() {
-        ArrayList<InventoryItem> loadedItems = FileRepository.loadStock();
+        // CHANGED: Removed FileRepository.loadStock() call since file handling was removed;
+        // keeping existing in-memory items in allItems if any were pre-populated.
+        ArrayList<InventoryItem> loadedItems = new ArrayList<>(allItems);
         allItems.clear();
-        if (loadedItems != null) {
+        if (!loadedItems.isEmpty()) {
             allItems.addAll(loadedItems);
         }
 
@@ -230,12 +233,13 @@ public class HelloController {
             }
         }
 
-        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) from storage.");
+        // CHANGED: Updated status message to reflect in-memory items instead of file storage
+        welcomeText.setText("Loaded " + ingredientList.size() + " item(s) in memory.");
         refreshListView(ingredientList);
     }
 
+    // CHANGED: Replaced duplicate persistStock() methods (lines 241-249) with a single no-file-handling method
     private void persistStock() {
-        FileRepository.saveStock(new ArrayList<>(allItems));
     }
 
     private void refreshListView(List<RawIngredient> itemsToShow) {

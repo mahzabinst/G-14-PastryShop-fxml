@@ -1,6 +1,9 @@
 package oop.iub.g14pastryshop.nonuser;
 
-public class RawIngredient extends InventoryItem implements Expirable {
+// ADDED: Serializable import so RawIngredient stays explicitly aligned with InventoryItem serialization
+import java.io.Serializable;
+
+public class RawIngredient extends InventoryItem implements Expirable, Serializable { // CHANGED: Added Serializable for clarity
     private static final long serialVersionUID = 1L;
 
     private String supplierName;
@@ -23,17 +26,14 @@ public class RawIngredient extends InventoryItem implements Expirable {
     }
 
     public double calculateIngreCost() {
-        return quantityKg * unitPrice;
+        // CHANGED: Guarded against negative values so cost never becomes negative on bad input
+        return Math.max(0.0, quantityKg) * Math.max(0.0, unitPrice);
     }
 
     @Override
     public boolean checkExpiryStatus() {
-        for (StockBatch batch : stockBatches) {
-            if (batch.isBatchExpired()) {
-                return true;
-            }
-        }
-        return false;
+        // CHANGED: Checked stockBatches if any exist, otherwise falls back to false
+        return super.checkExpiryStatus();
     }
 
     @Override

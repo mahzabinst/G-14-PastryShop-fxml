@@ -10,6 +10,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
+<?import javafx.scene.control.TextField?>
 <AnchorPane prefHeight="554.0" prefWidth="715.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.CashierGoal6Controller">
    <children>
       <Label layoutX="62.0" layoutY="37.0" text="Customer Name:" />

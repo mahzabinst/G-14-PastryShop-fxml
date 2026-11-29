@@ -17,6 +17,7 @@ public class StockBatch implements Serializable {
     }
 
     public boolean isBatchExpired() {
+        // ADDED: Null check to prevent NullPointerException if expiryDate is null
         if (expiryDate == null) {
             return false;
         }

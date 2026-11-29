@@ -7,19 +7,23 @@ import java.util.List;
 public class OutletStore implements Serializable {
     private static final long serialVersionUID = 1L;
 
-    private final String outletId;
+    private final String outletID;
     private String name;
     private String location;
     private final List<StockBatch> batches = new ArrayList<>();
 
-    public OutletStore(String outletId, String name, String location) {
-        this.outletId = outletId;
+    public OutletStore(String outletID, String name, String location) {
+        this.outletID = outletID;
         this.name = name;
         this.location = location;
     }
 
+    public String getOutletID() { // CHANGED: Standardized camelCase naming (outletID) while keeping getOutletId() below
+        return outletID;
+    }
+
     public String getOutletId() {
-        return outletId;
+        return outletID;
     }
 
     public String getName() {

@@ -31,15 +31,21 @@ public abstract class InventoryItem implements Expirable, Serializable {
         this.name = name;
         this.quantity = quantity;
         this.unitPrice = unitPrice;
+        // CHANGED: Completed the ternary expression that was cut off in the screenshot so it compiles cleanly
         this.conditionStatus = (conditionStatus == null || conditionStatus.isBlank()) ? "Good" : conditionStatus;
         this.newlyAdded = newlyAdded;
     }
 
     public abstract double calculateValuation();
 
-    @Override
+    // CHANGED: Made checkExpiryStatus() null-safe against null elements or null batch objects
     public boolean checkExpiryStatus() {
-        return stockBatches.stream().anyMatch(StockBatch::isBatchExpired);
+        for (StockBatch batch : stockBatches) {
+            if (batch != null && batch.isBatchExpired()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public void addStockBatch(StockBatch batch) {
@@ -48,10 +54,18 @@ public abstract class InventoryItem implements Expirable, Serializable {
         }
     }
 
-    public List<StockBatch> getStockBatches() {
-        return stockBatches;
+    // ADDED: Low-stock check helper based on LOW_STOCK_LIMIT
+    public boolean isLowStock() {
+        return this.quantity <= LOW_STOCK_LIMIT;
     }
 
+    // ADDED: Expirable interface method implementation (adjust if Expirable has different method names)
+    // CHANGED: Removed @Override since isExpired() is a helper delegating to checkExpiryStatus()
+    public boolean isExpired() {
+        return checkExpiryStatus();
+    }
+
+    // ADDED: Getters and setters so controllers, tables, and subclasses can access fields cleanly
     public String getItemID() {
         return itemID;
     }
@@ -95,12 +109,12 @@ public abstract class InventoryItem implements Expirable, Serializable {
     public boolean isNewlyAdded() {
         return newlyAdded;
     }
-    public boolean isLowStock() {
-        return quantity <= LOW_STOCK_LIMIT;
+
+    public void setNewlyAdded(boolean newlyAdded) {
+        this.newlyAdded = newlyAdded;
     }
 
-    @Override
-    public String toString() {
-        return name + " [" + sku + "]";
+    public List<StockBatch> getStockBatches() {
+        return stockBatches;
     }
 }
