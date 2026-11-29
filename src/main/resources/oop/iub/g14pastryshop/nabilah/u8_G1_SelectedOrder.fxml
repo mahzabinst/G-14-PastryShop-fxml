@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="520.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.G1_OrderDetails_ViewController">
+    <children>
+        <Label alignment="CENTER" layoutX="135.0" layoutY="24.0" prefHeight="45.0" prefWidth="450.0" text="Selected Delivery Order Details" textFill="#610d0d">
+            <font>
+                <Font size="26.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="95.0" text="Order ID:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="orderIdValueLabel" layoutX="195.0" layoutY="95.0" prefWidth="160.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="385.0" layoutY="95.0" text="Delivery Type:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="deliveryTypeValueLabel" layoutX="505.0" layoutY="95.0" prefWidth="170.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="135.0" text="Customer Name:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="customerNameValueLabel" layoutX="195.0" layoutY="135.0" prefWidth="160.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="385.0" layoutY="135.0" text="Driver ID:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="driverIdValueLabel" layoutX="505.0" layoutY="135.0" prefWidth="170.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="175.0" text="Delivery Address:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="addressValueLabel" layoutX="195.0" layoutY="175.0" prefWidth="475.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="215.0" text="COD Amount:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="codAmountValueLabel" layoutX="195.0" layoutY="215.0" prefWidth="160.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="385.0" layoutY="215.0" text="Total Payable Bill:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="totalBillValueLabel" layoutX="505.0" layoutY="215.0" prefWidth="170.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="255.0" text="Order Date:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="orderDateValueLabel" layoutX="195.0" layoutY="255.0" prefWidth="160.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="385.0" layoutY="255.0" text="Current Status:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="statusValueLabel" layoutX="505.0" layoutY="255.0" prefWidth="170.0" text="-" textFill="#610d0d">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="50.0" layoutY="298.0" text="Full Summary &amp; Instructions:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <TextArea fx:id="fullDetailsTextArea" editable="false" layoutX="50.0" layoutY="325.0" prefHeight="110.0" prefWidth="620.0" />
+
+        <Button layoutX="270.0" layoutY="458.0" mnemonicParsing="false" onAction="#backToDeliveryListButton" prefHeight="34.0" prefWidth="180.0" text="Back to Delivery List" />
+    </children>
+</AnchorPane>

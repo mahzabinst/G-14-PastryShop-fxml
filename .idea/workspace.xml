@@ -6,8 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u8_G1_MyDeliveries.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u8_G1_MyDeliveries.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,6 +53,7 @@
     "Application.HelloApplication.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",

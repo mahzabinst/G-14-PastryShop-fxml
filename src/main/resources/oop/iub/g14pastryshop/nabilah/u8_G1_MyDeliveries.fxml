@@ -1,26 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="580.0" prefWidth="774.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.DriverDashboardViewController">
+<AnchorPane prefHeight="540.0" prefWidth="820.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.G1_MyDeliveries_ViewController">
     <children>
-        <Label fx:id="deliveryDriverLabel" alignment="CENTER" layoutX="132.0" layoutY="40.0" prefHeight="97.0" prefWidth="510.0" text="In-House Delivery Driver" textFill="#610d0d">
+        <Label alignment="CENTER" layoutX="185.0" layoutY="24.0" prefHeight="45.0" prefWidth="450.0" text="My Assigned Deliveries" textFill="#610d0d">
             <font>
-                <Font size="39.0" />
+                <Font size="28.0" />
             </font>
         </Label>
-        <Button layoutX="61.0" layoutY="242.0" mnemonicParsing="false" onAction="#myDeliveriesButton" prefHeight="48.0" prefWidth="246.0" text="My Deliveries" />
-        <Button layoutX="427.0" layoutY="242.0" mnemonicParsing="false" onAction="#pickupAndVerifyButton" prefHeight="48.0" prefWidth="246.0" text="Pickup &amp; Verify" />
-        <Button layoutX="61.0" layoutY="312.0" mnemonicParsing="false" onAction="#otpVerificationAndHandoverButton" prefHeight="48.0" prefWidth="246.0" text="OTP Verification &amp; Handover" />
-        <Button layoutX="427.0" layoutY="312.0" mnemonicParsing="false" onAction="#codPaymentCollectionButton" prefHeight="48.0" prefWidth="246.0" text="COD Payment Collection" />
-        <Button layoutX="61.0" layoutY="382.0" mnemonicParsing="false" onAction="#reportDelayOrIssueButton" prefHeight="48.0" prefWidth="246.0" text="Report Delay / Issue" />
-        <Button layoutX="427.0" layoutY="382.0" mnemonicParsing="false" onAction="#returnFailedDeliveryButton" prefHeight="48.0" prefWidth="246.0" text="Return Failed Delivery" />
-        <Button layoutX="61.0" layoutY="452.0" mnemonicParsing="false" onAction="#shiftDeliverySummaryButton" prefHeight="48.0" prefWidth="246.0" text="Shift Delivery Summary" />
-        <Button layoutX="427.0" layoutY="452.0" mnemonicParsing="false" onAction="#signOutButton" prefHeight="48.0" prefWidth="246.0" text="Sign Out" />
+
+        <Label layoutX="35.0" layoutY="92.0" text="Filter by Status:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <ComboBox fx:id="statusFilterComboBox" layoutX="145.0" layoutY="88.0" prefHeight="30.0" prefWidth="210.0" promptText="Select Delivery Status" />
+        <Button layoutX="370.0" layoutY="88.0" mnemonicParsing="false" onAction="#applyFilterButton" prefHeight="30.0" prefWidth="120.0" text="Apply Filter" />
+        <Button layoutX="505.0" layoutY="88.0" mnemonicParsing="false" onAction="#viewOrderDetailsButton" prefHeight="30.0" prefWidth="140.0" text="View Order Details" />
+        <Button layoutX="660.0" layoutY="88.0" mnemonicParsing="false" onAction="#backToDashboardButton" prefHeight="30.0" prefWidth="125.0" text="Back to Dashboard" />
+
+        <TableView fx:id="assignedDeliveriesTableView" layoutX="35.0" layoutY="138.0" prefHeight="330.0" prefWidth="750.0">
+            <columns>
+                <TableColumn fx:id="orderIdCol" prefWidth="95.0" text="Order ID" />
+                <TableColumn fx:id="customerNameCol" prefWidth="145.0" text="Customer Name" />
+                <TableColumn fx:id="deliveryAddressCol" prefWidth="210.0" text="Delivery Address" />
+                <TableColumn fx:id="codAmountCol" prefWidth="105.0" text="COD Amount" />
+                <TableColumn fx:id="orderDateCol" prefWidth="95.0" text="Order Date" />
+                <TableColumn fx:id="deliveryStatusCol" prefWidth="100.0" text="Status" />
+            </columns>
+        </TableView>
+
+        <Label fx:id="statusMessageLabel" layoutX="35.0" layoutY="486.0" prefHeight="25.0" prefWidth="600.0" text="Status: Ready" textFill="#610d0d">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Label>
+        <Button layoutX="660.0" layoutY="484.0" mnemonicParsing="false" onAction="#resetFilterButton" prefHeight="30.0" prefWidth="125.0" text="Reset List" />
     </children>
 </AnchorPane>
-
-
