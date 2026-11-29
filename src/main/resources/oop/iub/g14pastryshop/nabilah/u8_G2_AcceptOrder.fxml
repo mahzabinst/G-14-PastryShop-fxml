@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.G2_AcceptConfirmation_ViewController">
+    <children>
+        <Label alignment="CENTER" layoutX="135.0" layoutY="24.0" prefHeight="45.0" prefWidth="450.0" text="Confirm Delivery Acceptance" textFill="#610d0d">
+            <font>
+                <Font size="26.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="95.0" text="Order ID:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="orderIdLabel" layoutX="210.0" layoutY="95.0" prefWidth="440.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="135.0" text="Customer Name:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="customerNameLabel" layoutX="210.0" layoutY="135.0" prefWidth="440.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="175.0" text="Delivery Address:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="deliveryAddressLabel" layoutX="210.0" layoutY="175.0" prefWidth="440.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="215.0" text="Total Payable Amount:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="totalAmountLabel" layoutX="210.0" layoutY="215.0" prefWidth="440.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="258.0" text="Acceptance Summary &amp; Instructions:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <TextArea fx:id="acceptanceSummaryTextArea" editable="false" layoutX="55.0" layoutY="285.0" prefHeight="95.0" prefWidth="610.0" />
+
+        <Button layoutX="160.0" layoutY="405.0" mnemonicParsing="false" onAction="#confirmAcceptanceButton" prefHeight="36.0" prefWidth="195.0" text="Confirm Acceptance" />
+        <Button layoutX="385.0" layoutY="405.0" mnemonicParsing="false" onAction="#backToListButton" prefHeight="36.0" prefWidth="175.0" text="Back to Pending List" />
+
+        <Label fx:id="statusLabel" layoutX="55.0" layoutY="460.0" prefWidth="610.0" text="Status: Review order summary and click Confirm Acceptance." textFill="#610d0d" />
+    </children>
+</AnchorPane>
