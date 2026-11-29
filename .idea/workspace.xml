@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="" />
+    <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G2_TrackDeliveries.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G2_TrackDeliveries.fxml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
