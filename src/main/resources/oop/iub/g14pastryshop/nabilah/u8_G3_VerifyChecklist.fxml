@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="480.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.G3_VerifyChecklist_ViewController">
+    <children>
+        <Label alignment="CENTER" layoutX="125.0" layoutY="24.0" prefHeight="45.0" prefWidth="450.0" text="Verify Customer Address &amp; Items" textFill="#610d0d">
+            <font>
+                <Font size="25.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="95.0" text="Order ID:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="orderIdLabel" layoutX="225.0" layoutY="95.0" prefWidth="410.0" text="-" textFill="#610d0d">
+            <font>
+                <Font size="15.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="135.0" text="Customer Name:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="customerNameLabel" layoutX="225.0" layoutY="135.0" prefWidth="410.0" text="-">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <Label layoutX="55.0" layoutY="175.0" text="Composed Address:">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+        <Label fx:id="composedAddressLabel" layoutX="225.0" layoutY="175.0" prefWidth="410.0" text="Road: -                                       , Area: -">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Label>
+
+        <CheckBox fx:id="addressVerifiedCheckBox" layoutX="55.0" layoutY="230.0" mnemonicParsing="false" text="Customer Address Verified (Road No &amp; Area No Valid)">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </CheckBox>
+        <CheckBox fx:id="itemsIntactCheckBox" layoutX="55.0" layoutY="272.0" mnemonicParsing="false" text="Pastry Box Seal &amp; Cake Items Intact">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </CheckBox>
+
+        <Button layoutX="135.0" layoutY="345.0" mnemonicParsing="false" onAction="#verifyAndStartDeliveryButton" prefHeight="36.0" prefWidth="210.0" text="Verify &amp; Start Delivery" />
+        <Button layoutX="375.0" layoutY="345.0" mnemonicParsing="false" onAction="#backToPickupListButton" prefHeight="36.0" prefWidth="185.0" text="Back to Accepted List" />
+
+        <Label fx:id="statusLabel" layoutX="55.0" layoutY="415.0" prefWidth="590.0" text="Status: Check both boxes to run DeliveryCheckable verification." textFill="#610d0d" />
+    </children>
+</AnchorPane>

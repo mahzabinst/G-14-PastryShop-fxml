@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.deliveryDriver.controller.G6_DelayLogView_ViewController">
+    <children>
+        <Label alignment="CENTER" layoutX="155.0" layoutY="20.0" prefHeight="45.0" prefWidth="450.0" text="Logged Delivery Delays &amp; Issues" textFill="#610d0d">
+            <font>
+                <Font size="25.0" />
+            </font>
+        </Label>
+
+        <TableView fx:id="delayedOrdersTableView" layoutX="35.0" layoutY="85.0" prefHeight="310.0" prefWidth="690.0">
+            <columns>
+                <TableColumn fx:id="orderIdCol" prefWidth="110.0" text="Order ID" />
+                <TableColumn fx:id="customerNameCol" prefWidth="165.0" text="Customer Name" />
+                <TableColumn fx:id="addressCol" prefWidth="230.0" text="Address" />
+                <TableColumn fx:id="statusCol" prefWidth="185.0" text="Delay Status" />
+            </columns>
+        </TableView>
+
+        <Button layoutX="280.0" layoutY="420.0" mnemonicParsing="false" onAction="#backToReportFormButton" prefHeight="36.0" prefWidth="200.0" text="Back to Delay Report Form" />
+    </children>
+</AnchorPane>
