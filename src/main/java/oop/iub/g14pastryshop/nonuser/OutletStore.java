@@ -14,7 +14,7 @@ public abstract class OutletStore implements Serializable, Auditable {
     protected double totalRevenue;
     protected double wastageCost;
     protected LocalDate reportDate; //serializable helps
-    protected final double minProfitMargin = 0.15; //(final -->15% fixed for all)
+    protected final double minProfitMargin = 15; //(final -->15% fixed for all)
     protected boolean taxPaid; // by default False
 
 
