@@ -4,6 +4,12 @@ public class BranchManager extends User{
     private String branchManagerID; //{Primary}
     private String branchId; // {Foreign}
 
+    //NEDED FOR USING USER ZERO CONTRUCTOR 
+
+    public BranchManager() {
+    super();
+    }
+
     public BranchManager(String branchManagerID, String branchId) {
         this.branchManagerID = branchManagerID;
         this.branchId = branchId;
