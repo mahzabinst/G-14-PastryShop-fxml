@@ -1,6 +1,7 @@
 module oop.iub.g14pastryshop {
     requires javafx.controls;
     requires javafx.fxml;
+    requires javafx.base;
 
 
     opens oop.iub.g14pastryshop to javafx.fxml;

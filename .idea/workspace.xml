@@ -5,30 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/DashboardViewController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/model/BranchActivity.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/model/DeliveryAssignment.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u1_dashboardView.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/HelloApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/BranchActivity.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/DeliveryAssignment.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/EmployeeShift.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/EmployeeShift.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/HygieneCheckable.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryCheckable.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryOrder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/ExpressDelivery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/ExpressDelivery.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/StandardDelivery.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/StandardDelivery.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/BranchManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/BranchManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/InHouseDeliveryDriver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/InHouseDeliveryDriver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/user/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u2_dashboardView.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -80,7 +59,7 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "2412448",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/hp/Downloads/G-14-PastryShop-fxml/G-14-PastryShop-fxml",
+    "last_opened_file_path": "C:/Users/hp/Downloads/G-14-PastryShop-fxml/G-14-PastryShop-fxml/src/main/resources/oop/iub/g14pastryshop/nabilah",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Libraries",
     "project.structure.proportion": "0.15",
@@ -90,6 +69,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\hp\Downloads\G-14-PastryShop-fxml\G-14-PastryShop-fxml\src\main\resources\oop\iub\g14pastryshop\nabilah" />
       <recent name="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
