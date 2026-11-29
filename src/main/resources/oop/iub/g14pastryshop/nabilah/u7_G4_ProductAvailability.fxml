@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="540.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.G4_ProductAvailability_ViewController">
+<AnchorPane prefHeight="540.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.G4_ProductAvailability_ViewController">
     <fx:define>
         <ToggleGroup fx:id="availabilityToggleGroup" />
     </fx:define>
@@ -19,7 +19,7 @@
                 <Font size="26.0" />
             </font>
         </Label>
-        <Button layoutX="620.0" layoutY="28.0" mnemonicParsing="false" onAction="#backToDashboardButton" prefHeight="30.0" prefWidth="125.0" text="Back to Dashboard" />
+        <Button layoutX="620.0" layoutY="28.0" mnemonicParsing="false" onAction="#backToDashboardButton" prefHeight="30.0" prefWidth="125.0" text="Home" />
 
         <TableView fx:id="productCatalogTableView" layoutX="35.0" layoutY="85.0" prefHeight="310.0" prefWidth="710.0">
             <columns>
@@ -35,18 +35,21 @@
                 <Font size="15.0" />
             </font>
         </Label>
-        <RadioButton fx:id="availableRadioButton" layoutX="210.0" layoutY="421.0" mnemonicParsing="false" text="Available" toggleGroup="$availabilityToggleGroup">
+        <RadioButton fx:id="availableRadioButton" layoutX="210.0" layoutY="421.0" mnemonicParsing="false" text="Available">
             <font>
                 <Font size="14.0" />
             </font>
         </RadioButton>
-        <RadioButton fx:id="outOfStockRadioButton" layoutX="320.0" layoutY="421.0" mnemonicParsing="false" text="Out of Stock" toggleGroup="$availabilityToggleGroup">
+        <RadioButton fx:id="outOfStockRadioButton" layoutX="320.0" layoutY="421.0" mnemonicParsing="false" text="Out of Stock">
             <font>
                 <Font size="14.0" />
             </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="availabilityToggleGroup" />
+         </toggleGroup>
         </RadioButton>
 
-        <Button layoutX="465.0" layoutY="415.0" mnemonicParsing="false" onAction="#updateStatusButton" prefHeight="34.0" prefWidth="170.0" text="Update Status" />
+        <Button layoutX="465.0" layoutY="415.0" mnemonicParsing="false" onAction="#updateStatusButton" prefHeight="34.0" prefWidth="160.0" text="Update Status" />
 
         <Label fx:id="statusMessageLabel" layoutX="35.0" layoutY="480.0" prefWidth="710.0" text="Status: Select a product row from the table and update its availability." textFill="#610d0d" />
     </children>

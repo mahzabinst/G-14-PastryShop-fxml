@@ -4,9 +4,45 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="">
+    <list default="true" id="b3b223e8-b7d8-41b4-8ee0-62c0e1f0c242" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/LoginViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/G4_ProductAvailability_ViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/G5_ShiftManagement_ViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/G6_DelayLogView_ViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/G6_ReportIssue_ViewController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/model/AssignedDelivery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/model/DeliveryOrder.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/model/DeliveryOrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/model/ExpressDelivery.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/ProductDummy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/StaffDummy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/model/BranchProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/LoginView.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G2_TrackDeliveries.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G2_TrackDeliveries.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AssignedOrders.bin" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/HelloApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/DashboardViewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/DashboardViewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/G1_View_Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/G1_View_Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/viewSummary_Controller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/controller/G_3_viewSummary_Controller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/DriverDashboardViewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/DriverDashboardViewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/G1_MyDeliveries_ViewController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/deliveryDriver/controller/G1_MyDeliveries_ViewController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/ActivityDummy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/ActivityDummy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/BranchSales.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/model/BranchSales.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/OutletStore.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/SalesDummy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/SalesDummy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/EmployeeShift.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/branchManager/model/EmployeeShift.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/branchManager/HygieneCheck.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/model/HygieneCheck.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/CustomerAddress.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/model/CustomerAddress.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/DeliveryOrder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/ExpressDelivery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/oop/iub/g14pastryshop/nonuser/inHouseDeliveryDriver/StandardDelivery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/hello-view.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G3_viewSummary.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G3_viewSummary.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G4_ProductAvailability.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G4_ProductAvailability.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G5_ShiftManagement.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u7_G5_ShiftManagement.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah/u8_G1_SelectedOrder.fxml" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -16,7 +52,6 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="FxmlFile" />
         <option value="Class" />
       </list>
     </option>
@@ -37,10 +72,10 @@
   }
 }</component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 3,
+  &quot;associatedIndex&quot;: 4,
   &quot;fromUser&quot;: false
 }</component>
-  <component name="ProjectId" id="3MjqWQS88y3lGM9bpsb0ntBUvcT" />
+  <component name="ProjectId" id="3Mmfw4msXU49TXKcIiZtrpZYLNR" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="1" id="Add" />
   </component>
@@ -59,30 +94,25 @@
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "2412448",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/hp/Downloads/G-14-PastryShop-fxml/G-14-PastryShop-fxml/src/main/resources/oop/iub/g14pastryshop/nabilah",
+    "last_opened_file_path": "C:/Users/hp/Downloads/G-14-PastryShop-fxml (1)/G-14-PastryShop-fxml/src/main/resources/oop/iub/g14pastryshop/nabilah",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
     "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\hp\Downloads\G-14-PastryShop-fxml\G-14-PastryShop-fxml\src\main\resources\oop\iub\g14pastryshop\nabilah" />
-      <recent name="$PROJECT_DIR$/src/main/resources/oop/iub/g14pastryshop/nabilah" />
-    </key>
-    <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="oop.iub.g14pastryshop.nonuser.Utility" />
+      <recent name="C:\Users\hp\Downloads\G-14-PastryShop-fxml (1)\G-14-PastryShop-fxml\src\main\resources\oop\iub\g14pastryshop\nabilah" />
     </key>
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="b9303a03-3a27-4e50-81e0-149db583fe37" name="Changes" comment="" />
-      <created>1795874355966</created>
+      <changelist id="b3b223e8-b7d8-41b4-8ee0-62c0e1f0c242" name="Changes" comment="" />
+      <created>1795960903009</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1795874355966</updated>
+      <updated>1795960903009</updated>
     </task>
     <servers />
   </component>

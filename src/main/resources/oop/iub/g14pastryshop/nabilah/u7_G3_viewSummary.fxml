@@ -8,20 +8,19 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.viewSummary_Controller">
+<AnchorPane prefHeight="454.0" prefWidth="708.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.G_3_viewSummary_Controller">
    <children>
       <Label layoutX="14.0" layoutY="14.0" prefHeight="67.0" prefWidth="452.0" text="Branch Summary">
          <font>
             <Font size="24.0" />
          </font>
       </Label>
-      <TableView fx:id="summaryTABLEVIEW" layoutX="14.0" layoutY="127.0" prefHeight="172.0" prefWidth="568.0">
+      <TableView fx:id="summaryTABLEVIEW" layoutX="14.0" layoutY="127.0" prefHeight="172.0" prefWidth="683.0">
         <columns>
-          <TableColumn fx:id="idCOL" prefWidth="103.99996948242188" text="ID" />
-          <TableColumn fx:id="branchCOL" prefWidth="186.66668701171875" text="Branch" />
-            <TableColumn fx:id="opCostCOL" prefWidth="132.66665649414062" text="Op Cost" />
-            <TableColumn fx:id="dateCOL" prefWidth="144.666748046875" text="Date" />
+          <TableColumn fx:id="idCOL" prefWidth="157.0" text="ID" />
+          <TableColumn fx:id="branchCOL" prefWidth="209.0" text="Branch" />
+            <TableColumn fx:id="opCostCOL" prefWidth="165.0" text="Op Cost" />
+            <TableColumn fx:id="dateCOL" prefWidth="151.0" text="Date" />
         </columns>
       </TableView>
       <Button layoutX="14.0" layoutY="319.0" mnemonicParsing="false" onAction="#calculateBUTTON" prefHeight="33.0" prefWidth="303.0" text="Calculate Summary">
@@ -29,8 +28,13 @@
             <Font size="14.0" />
          </font>
       </Button>
-      <Label fx:id="salesResultLBL" layoutX="334.0" layoutY="319.0" prefHeight="33.0" prefWidth="245.0" style="-fx-border-color: gray;" />
-      <ComboBox fx:id="branchfilterCOMBO" layoutX="16.0" layoutY="81.0" prefHeight="26.0" prefWidth="331.0" />
-      <Button layoutX="373.0" layoutY="81.0" mnemonicParsing="false" onAction="#filterButton" prefHeight="26.0" prefWidth="209.0" text="Filter" />
+      <Label fx:id="salesResultLBL" layoutX="334.0" layoutY="319.0" prefHeight="33.0" prefWidth="362.0" style="-fx-border-color: gray;" />
+      <ComboBox fx:id="branchfilterCOMBO" layoutX="16.0" layoutY="81.0" prefHeight="26.0" prefWidth="434.0" />
+      <Button layoutX="490.0" layoutY="81.0" mnemonicParsing="false" onAction="#filterButton" prefHeight="26.0" prefWidth="205.0" text="Filter" />
+      <Button layoutX="16.0" layoutY="376.0" mnemonicParsing="false" onAction="#backtoDash" prefHeight="33.0" prefWidth="303.0" text="Back">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Button>
    </children>
 </AnchorPane>

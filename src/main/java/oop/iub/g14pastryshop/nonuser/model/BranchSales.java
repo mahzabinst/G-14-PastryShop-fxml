@@ -1,4 +1,4 @@
-package oop.iub.g14pastryshop.nonuser;
+package oop.iub.g14pastryshop.nonuser.model;
 
 import java.io.Serializable;
 import java.time.LocalDate;

@@ -9,14 +9,14 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="540.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.G5_ShiftManagement_ViewController">
+<AnchorPane prefHeight="540.0" prefWidth="780.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.branchManager.controller.G5_ShiftManagement_ViewController">
     <children>
         <Label alignment="CENTER" layoutX="165.0" layoutY="20.0" prefHeight="45.0" prefWidth="450.0" text="Employee Shift Management" textFill="#610d0d">
             <font>
                 <Font size="26.0" />
             </font>
         </Label>
-        <Button layoutX="620.0" layoutY="28.0" mnemonicParsing="false" onAction="#backToDashboardButton" prefHeight="30.0" prefWidth="125.0" text="Back to Dashboard" />
+        <Button layoutX="620.0" layoutY="28.0" mnemonicParsing="false" onAction="#backToDashboardButton" prefHeight="30.0" prefWidth="125.0" text="Home" />
 
         <Label layoutX="35.0" layoutY="88.0" text="Shift Date:">
             <font>

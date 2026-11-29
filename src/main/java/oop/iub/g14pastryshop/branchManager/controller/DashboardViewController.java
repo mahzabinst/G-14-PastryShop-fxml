@@ -9,41 +9,42 @@ import static oop.iub.g14pastryshop.nonuser.Utility.Navigation.navigate;
 
 public class DashboardViewController
 {
-    @javafx.fxml.FXML
-    private Label branchManagerLabel;
 
     @javafx.fxml.FXML
     public void initialize() {
 
     }
 
-    @javafx.fxml.FXML
+    @java.lang.Deprecated
     public void dailySalesAndOperationalSummaryButton(ActionEvent actionEvent)throws IOException {
         navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G3_viewSummary.fxml");
     }
 
-    @javafx.fxml.FXML
+    @java.lang.Deprecated
     public void hygieneComplianceAuditButton(ActionEvent actionEvent) throws IOException {
     }
 
-    @javafx.fxml.FXML
+    @java.lang.Deprecated
     public void deliveryManagementButton(ActionEvent actionEvent) throws IOException {
         navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G1_View.fxml");
     }
 
-    @javafx.fxml.FXML
+    @java.lang.Deprecated
     public void staffAttendanceButton(ActionEvent actionEvent) throws IOException {
     }
 
-    @javafx.fxml.FXML
-    public void productAvailabilityButton(ActionEvent actionEvent) {
+    @java.lang.Deprecated
+    public void productAvailabilityButton(ActionEvent actionEvent) throws IOException {
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G4_ProductAvailability.fxml");
     }
 
-    @javafx.fxml.FXML
+    @java.lang.Deprecated
     public void branchPromotionsButton(ActionEvent actionEvent) {
     }
 
-    @javafx.fxml.FXML
-    public void shiftManagementButton(ActionEvent actionEvent) {
+    @java.lang.Deprecated
+    public void shiftManagementButton(ActionEvent actionEvent) throws IOException {
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u7_G5_ShiftManagement.fxml");
     }
+
 }

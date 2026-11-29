@@ -3,6 +3,10 @@ package oop.iub.g14pastryshop.deliveryDriver.controller;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Label;
 
+import java.io.IOException;
+
+import static oop.iub.g14pastryshop.nonuser.Utility.Navigation.navigate;
+
 public class DriverDashboardViewController
 {
     @javafx.fxml.FXML
@@ -13,7 +17,8 @@ public class DriverDashboardViewController
     }
 
     @javafx.fxml.FXML
-    public void myDeliveriesButton(ActionEvent actionEvent) {
+    public void myDeliveriesButton(ActionEvent actionEvent) throws IOException {
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u8_G1_MyDeliveries.fxml");
     }
 
     @javafx.fxml.FXML
@@ -41,6 +46,7 @@ public class DriverDashboardViewController
     }
 
     @javafx.fxml.FXML
-    public void reportDelayOrIssueButton(ActionEvent actionEvent) {
+    public void reportDelayOrIssueButton(ActionEvent actionEvent) throws IOException {
+        navigate(actionEvent, "/oop/iub/g14pastryshop/nabilah/u8_G6_ReportIssue.fxml");
     }
 }

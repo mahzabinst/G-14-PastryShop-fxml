@@ -1,5 +1,7 @@
 package oop.iub.g14pastryshop.nonuser;
 
+import oop.iub.g14pastryshop.nonuser.model.BranchSales;
+
 import java.time.LocalDate;
 
 public class SalesDummy
