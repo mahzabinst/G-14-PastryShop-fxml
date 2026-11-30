@@ -10,6 +10,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 
 
+<?import javafx.scene.control.TextField?>
 <AnchorPane prefHeight="571.0" prefWidth="744.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="oop.iub.g14pastryshop.CashierGoal4Controller">
    <children>
       <ComboBox fx:id="reportFilterComboBox" layoutX="162.0" layoutY="32.0" prefWidth="150.0" />
